@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="cli_new">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../WEB3_API/my-jars/cli_new.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
